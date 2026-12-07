@@ -39,7 +39,7 @@ Monitoring mode demonstrates observation rather than enforcement.
 ## Run locally
 
 1. Clone or download this repository.
-2. Open `index.html` in a modern browser.
+2. Open `index.html.html` in a modern browser.
 3. Select a demo example or enter a synthetic prompt and scan it.
 4. Run the benchmark and optionally export the CSV report.
 
